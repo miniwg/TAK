@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<service>
+  <short>CloudTAK-Video</short>
+  <description>CloudTAK video streamer
+  Created by Mini workgroups ltd
+  </description>
+  <port protocol="tcp" port="9997"/>
+</service>
