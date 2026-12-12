@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<service>
+  <short>CloudTAK-GoLive</short>
+  <description>CloudTAK Go Live video streamer
+  Created by Mini workgroups ltd
+  </description>
+  <port protocol="tcp" port="8189"/>
+  <port protocol="udp" port="8189"/>
+</service>
